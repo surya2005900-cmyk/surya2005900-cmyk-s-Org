@@ -1,0 +1,8 @@
+{
+  "name": "Fashion Dress Store",
+  "description": "A premium luxury fashion e-commerce store offering stunning curated collections for Men, Women, and Kids with an elegant, high-end experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
